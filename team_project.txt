@@ -1,3 +1,7 @@
 Team Project
 Version 1.0
+<<<<<<< HEAD
 feature A implemented
+=======
+feature B implemented
+>>>>>>> 0db8e2339af47d686c4f7da085d54a1e8e98fe79
